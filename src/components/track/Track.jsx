@@ -5,10 +5,9 @@ import { GLTFLoader } from "three/addons/loaders/GLTFLoader";
 
 import { Ramp } from "./Ramp";
 import { ColliderBox } from "./ColliderBox";
-import KamarGLB from "../../models/kamar.glb";
 
 export function Track() {
-  const kamar = useLoader(GLTFLoader, KamarGLB);
+  const kamar = useLoader(GLTFLoader, "./assets/kamar.glb");
 
   const colorMap = useLoader(TextureLoader, "./textures/track.png");
 
